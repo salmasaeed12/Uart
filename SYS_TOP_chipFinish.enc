@@ -1,0 +1,8 @@
+################################################
+#                                              #
+# Silicon Perspective, A Cadence Company       #
+# FirstEncounter Design Restore script         #
+#    for design session: db/SYS_TOP_chipFinish.enc                     
+#                                              #
+################################################
+restoreDesign db/SYS_TOP_chipFinish.enc.dat SYS_TOP
